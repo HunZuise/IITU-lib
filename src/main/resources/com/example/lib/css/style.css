@@ -1,0 +1,40 @@
+.red-color {
+    -fx-background-color: #880000;
+}
+
+.white-color {
+    -fx-background-color: white;
+}
+
+.black-color {
+    -fx-background-color: #090C21;
+}
+
+.black-red-color {
+    -fx-background-color: #65131F;
+}
+
+.logo-iitu {
+    -fx-border-radius: 30;
+    -fx-border-color: white;
+}
+
+.menu-button {
+    -fx-background-color: #65131F;
+}
+
+.menu-button:hover {
+    -fx-background-color: #8F1829;
+}
+
+.active {
+    -fx-background-color: #8F1829;
+}
+
+.button-only {
+    -fx-background-color: red;
+}
+
+.button-only:hover {
+    -fx-background-color: #A70000;
+}
